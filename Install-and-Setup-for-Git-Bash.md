@@ -7,15 +7,12 @@
 2. Download and install GIT from:
  https://git-scm.com/download/win
 3. Make sure you have Git Bash checked during installation
-
 4. Continue installation with default selections
 6. Launch Git Bash from the Windows Start Menu
+6. 'pwd' to see your current working directory
 
 # Using Git Bash
-6. 'pwd' to see your current working directory
-7. Navigate to your GIT Repository in your web browser
-
-
+Navigate to your GIT Repository in your web browser
    - Copy the HTTPS field under "<> Code" and clone it like on Git Bash as shown here:
 
 
