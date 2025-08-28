@@ -4,6 +4,6 @@ Welcome to the SavC-TechJournal-SYS320 wiki! This chronicles my labs and notes f
 ***
 # Projects, Labs, Documentation 
 
-## Week 1: Introduction and Setuo
+## Week 1: Introduction and Setup
 
 [[Install and Setup for Git Bash]]
