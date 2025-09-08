@@ -52,3 +52,12 @@ Get-WmiObject -Namespace "root\CIMV2" -List | Where-Object { $_.Name -ilike "Win
 <img width="852" height="230" alt="image" src="https://github.com/user-attachments/assets/b2e3a5ef-0641-4fa5-8528-6de16ba59d00" />
 
 ***
+
+```
+# Get DHCP Server IP 
+# Hide the table headers
+Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled = True" | select DHCPServer | Format-Table -HideTableHeaders
+```
+> `select` is a built in alias for `Select-Object`
+
+<img width="1010" height="135" alt="image" src="https://github.com/user-attachments/assets/cb2829b5-eb8e-4ae3-a060-6bb6f12d7e63" />
