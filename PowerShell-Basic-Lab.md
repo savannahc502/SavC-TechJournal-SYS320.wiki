@@ -61,3 +61,7 @@ Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled = True" |
 > `select` is a built in alias for `Select-Object`
 
 <img width="1010" height="135" alt="image" src="https://github.com/user-attachments/assets/cb2829b5-eb8e-4ae3-a060-6bb6f12d7e63" />
+
+***
+
+
