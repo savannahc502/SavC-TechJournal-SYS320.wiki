@@ -7,3 +7,11 @@ Welcome to the SavC-TechJournal-SYS320 wiki! This chronicles my labs and notes f
 ## Week 1: Introduction and Setup
 
 [[Install and Setup for Git Bash]]
+
+## Week 2: PowerShell Cmdlets and Members
+
+[[PowerShell Basic Lab]]
+
+[[Process Management Lab]]
+
+[[Ubuntu GIT Repository Connection]]
