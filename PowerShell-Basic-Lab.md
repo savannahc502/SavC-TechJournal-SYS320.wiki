@@ -1,0 +1,54 @@
+# PowerShell cmdlets
+`Cmdlets` are native PowerShell commands. They perform an action and typically return a Microsoft .NET object
+
+PowerShell uses a Verb-Noun name pair to name cmdlets.
+* The verb identifies the action that the cmdlet performs
+* The noun identifies the resource on which the cmdlet performs its
+
+## PowerShell cmdlet Properties 
+
+`Properties` are members of the class that contain data. Different types of objects have different properties.
+* Use `Get-Member` to get the properties of an object
+
+The object Process returned from Get-Process cmdlet has a property called `ProcessName` which is a String type property.
+
+## PowerShell cmdlet Methods 
+
+A `method` is a set of instructions that specify an action you can perform on the object returned by the cmdlet.
+
+Example: 
+```
+Get-Process | Get Member -MemberType Method
+```
+> Kill method for a Process Object returned by Get-Process cmdlet, terminates a process.
+
+
+# Lab Part 1: Networking
+
+```
+# Get IPv4 Address from the Ethernet Interface 
+(Get-NetIPAddress -AddressFamily IPv4 | Where-Object { $_.InterfaceAlias -ilike "Ethernet*" }).IPAddress
+```
+
+<img width="852" height="139" alt="image" src="https://github.com/user-attachments/assets/e9c0eaa7-4c4b-4787-b9d9-8e248612888b" />
+
+***
+
+```
+# Get IPv4 PrefixLength from Ethernet Interface
+((Get-NetIPAddress -AddressFamily IPv4 | Where-Object { $_.InterfaceAlias -ilike "Ethernet*" }).PrefixLength
+```
+
+<img width="850" height="64" alt="image" src="https://github.com/user-attachments/assets/b671c1e7-faf2-4643-94f9-39c134fa24a8" />
+
+***
+
+```
+# Show me what classes there is of Win32 library that starts with net
+# Sort alphabetically
+Get-WmiObject -Namespace "root\CIMV2" -List | Where-Object { $_.Name -ilike "Win32_Net*" } | Sort-Object Name
+```
+
+<img width="852" height="230" alt="image" src="https://github.com/user-attachments/assets/b2e3a5ef-0641-4fa5-8528-6de16ba59d00" />
+
+***
