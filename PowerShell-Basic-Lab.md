@@ -64,4 +64,11 @@ Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled = True" |
 
 ***
 
+```
+# Get DNS Server IPs for Ethernet interface and only display the first one
+(Get-DNSClientServerAddress -AddressFamily IPv4 | Where-Object { $_.InterfaceAlias -ilike "*Ethernet*" }).ServerAddresses[0]
+```
 
+<img width="615" height="109" alt="image" src="https://github.com/user-attachments/assets/6a7ac2bc-9eff-43f1-8e06-d2d7ea698fdf" />
+
+***
