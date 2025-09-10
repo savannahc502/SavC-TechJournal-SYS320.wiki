@@ -14,6 +14,9 @@ Excluding System32: Process Path Filter Script
 ***
 Alphabetized Stopped Services to CSV 
 
+<img width="612" height="520" alt="image" src="https://github.com/user-attachments/assets/8029ca61-389d-46a5-9a71-fb5071525ac3" />
+
+[proc_management03.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/Process_Management/proc_management03.ps1)
 
 ***
 Chrome Launch or Termination
