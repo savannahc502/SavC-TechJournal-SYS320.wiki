@@ -94,3 +94,4 @@ Create a folder called "outfolder" if it does not already exists
 
 List all the files in your working directory that has the extension ".ps1" and save the results to out.csv file in "outfolder" directory
 
+[save_list_ps1_files.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/save_list_ps1_files.ps1)
