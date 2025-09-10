@@ -20,3 +20,7 @@ Alphabetized Stopped Services to CSV
 
 ***
 Chrome Launch or Termination
+
+<img width="571" height="231" alt="image" src="https://github.com/user-attachments/assets/335cd229-57a3-43ed-8db4-c7e04f33d807" />
+
+[proc_management04.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/Process_Management/proc_management04.ps1)
