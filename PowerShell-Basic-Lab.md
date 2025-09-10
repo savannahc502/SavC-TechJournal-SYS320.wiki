@@ -100,7 +100,7 @@ List all the files in your working directory that has the extension ".ps1" and s
 
 ***
 
-# Without changing the directory (do your operations recursively without getting into the child directory), find every .csv file and change their extensions to .log. Then, recursively display all the files. 
+Without changing the directory (do your operations recursively without getting into the child directory), find every .csv file and change their extensions to .log. Then, recursively display all the files. 
 
 [csv_to_log_recursive.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/csv_to_log_recursive.ps1)
 
