@@ -19,6 +19,6 @@ Welcome to the SavC-TechJournal-SYS320 wiki! This chronicles my labs and notes f
 
 [[PowerShell Basic Lab]]
 
-[[Process Management Lab]]
+[[PowerShell Process Management Lab]]
 
 [[Ubuntu GIT Repository Connection]]
