@@ -104,4 +104,4 @@ Without changing the directory (do your operations recursively without getting i
 
 [csv_to_log_recursive.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/csv_to_log_recursive.ps1)
 
-<img width="431" height="391" alt="image" src="https://github.com/user-attachments/assets/4f60d656-4df1-4ee4-8f47-cb08904b3b24" />
+<img width="497" height="516" alt="image" src="https://github.com/user-attachments/assets/1e156e1f-f339-4a18-a5dc-7c9fe642c078" />
