@@ -81,3 +81,8 @@ Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled = True" |
 
 ***
 
+<img width="465" height="519" alt="image" src="https://github.com/user-attachments/assets/6832053c-69e9-4f8b-a562-ef2a3fc0e3f5" />
+
+[outfolder_creation.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/outfolder_creation.ps1)
+
+***
