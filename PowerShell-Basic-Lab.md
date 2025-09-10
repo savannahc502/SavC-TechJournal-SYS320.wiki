@@ -75,14 +75,22 @@ Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled = True" |
 
 # Part-2 Directory Listings
 
-<img width="469" height="133" alt="image" src="https://github.com/user-attachments/assets/d3cc2af2-873a-4c7f-9f82-b753b08e6a38" />
+List all the files in your working directory that has the extension ".ps1"  
 
 [list_ps1_files.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/list_ps1_files.ps1)
 
+<img width="469" height="133" alt="image" src="https://github.com/user-attachments/assets/d3cc2af2-873a-4c7f-9f82-b753b08e6a38" />
+
+
 ***
 
-<img width="465" height="519" alt="image" src="https://github.com/user-attachments/assets/6832053c-69e9-4f8b-a562-ef2a3fc0e3f5" />
+Create a folder called "outfolder" if it does not already exists
 
 [outfolder_creation.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/outfolder_creation.ps1)
 
+<img width="465" height="519" alt="image" src="https://github.com/user-attachments/assets/6832053c-69e9-4f8b-a562-ef2a3fc0e3f5" />
+
 ***
+
+List all the files in your working directory that has the extension ".ps1" and save the results to out.csv file in "outfolder" directory
+
