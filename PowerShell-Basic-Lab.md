@@ -95,3 +95,13 @@ Create a folder called "outfolder" if it does not already exists
 List all the files in your working directory that has the extension ".ps1" and save the results to out.csv file in "outfolder" directory
 
 [save_list_ps1_files.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/save_list_ps1_files.ps1)
+
+<img width="449" height="424" alt="image" src="https://github.com/user-attachments/assets/35b83b24-e925-49ee-9bcf-dad503acb636" />
+
+***
+
+# Without changing the directory (do your operations recursively without getting into the child directory), find every .csv file and change their extensions to .log. Then, recursively display all the files. 
+
+[csv_to_log_recursive.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/csv_to_log_recursive.ps1)
+
+<img width="431" height="391" alt="image" src="https://github.com/user-attachments/assets/4f60d656-4df1-4ee4-8f47-cb08904b3b24" />
