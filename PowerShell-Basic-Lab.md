@@ -79,3 +79,5 @@ Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled = True" |
 
 [list_ps1_files.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week02/list_ps1_files.ps1)
 
+***
+
