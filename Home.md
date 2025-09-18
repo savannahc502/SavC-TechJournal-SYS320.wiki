@@ -22,3 +22,5 @@ Welcome to the SavC-TechJournal-SYS320 wiki! This chronicles my labs and notes f
 [[PowerShell Process Management Lab]]
 
 ## Week 3: PowerShell Flow Control
+
+[[Functions and Event Logs Lab]]
