@@ -28,13 +28,12 @@ From every file with .log extension in the directory, only get logs that contain
 ***
 
 Display only IP addresses for 404 (Not Found) records
-<img width="694" height="638" alt="image" src="https://github.com/user-attachments/assets/c1622e67-eb3f-4ad5-9626-e6a7b76fe367" />
+<img width="746" height="563" alt="image" src="https://github.com/user-attachments/assets/40050fee-e675-4b1c-bc52-d8ba1e383c3f" />
 
 ***
 
 Count $ips from Number 8
 
-<img width="542" height="450" alt="image" src="https://github.com/user-attachments/assets/ffece831-0d9a-4cc0-b216-69d291bc070d" />
 
 ***
 
