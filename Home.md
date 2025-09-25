@@ -24,3 +24,13 @@ Welcome to the SavC-TechJournal-SYS320 wiki! This chronicles my labs and notes f
 ## Week 3: PowerShell Flow Control
 
 [[Functions and Event Logs Lab]]
+
+## Week 4 and 5:  PowerShell and Accessing File Content, Web Scraping, and Regex
+
+[[Windows Apache Logs Lab]]
+
+[[HTML Elements and Web Requests]]
+
+[[Parsing Apache Logs]]
+
+[[Scraping Champlain Classes]]
