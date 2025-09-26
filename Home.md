@@ -28,6 +28,7 @@ Welcome to the SavC-TechJournal-SYS320 wiki! This chronicles my labs and notes f
 ## Week 4 and 5:  PowerShell and Accessing File Content, Web Scraping, and Regex
 
 [[Windows Apache Logs Lab]]
+* [[XAMMP Install on Windows]]
 
 [[HTML Elements and Web Requests]]
 
