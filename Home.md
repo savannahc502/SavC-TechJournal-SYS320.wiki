@@ -30,8 +30,8 @@ Welcome to the SavC-TechJournal-SYS320 wiki! This chronicles my labs and notes f
 [[Windows Apache Logs Lab]]
 * [[XAMMP Install on Windows]]
 
-[[HTML Elements and Web Requests]]
-
 [[Parsing Apache Logs]]
+
+[[HTML Elements and Web Requests]]
 
 [[Scraping Champlain Classes]]
