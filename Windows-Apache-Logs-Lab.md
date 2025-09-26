@@ -34,6 +34,7 @@ Display only IP addresses for 404 (Not Found) records
 
 Count $ips from Number 8
 
+<img width="682" height="490" alt="image" src="https://github.com/user-attachments/assets/d2de10e0-5488-40d7-94f8-851e768ab13b" />
 
 ***
 
