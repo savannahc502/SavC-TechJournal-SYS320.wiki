@@ -5,6 +5,10 @@ This repository contains my PowerShell-based solution for the "Scraping Champlai
 * Translating non-standard day formats into arrays
 * Running queries to filter, sort, and group course data based on instructor, location, and subject codes
 
+Code: 
+* [main_scraping.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week04/main_scraping.ps1)
+* [table-scraping.ps1](https://github.com/savannahc502/SavC-TechJournal-SYS320/blob/main/week04/table-scraping.ps1)
+
 # Scrape a Table and Save to Custom Object 
 
 First step was to write a PowerShell function that scrapes the table from the web page and saves the content to a custom object. Then, it needs to call the function from another script file (using dot notation) and print the returned table to make sure it is working.
