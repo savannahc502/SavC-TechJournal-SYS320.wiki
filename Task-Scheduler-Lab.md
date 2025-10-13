@@ -5,24 +5,24 @@ This lab demonstrates how to automate email alerts using PowerShell scripts, con
 
 # A. Configuration Management
 
-Files
+## Files
 * configuration.txt: Stores two key settings:
   * Number of days to evaluate logs
   * Daily execution time (e.g., 1:12 PM)
 * Configuration.ps1: PowerShell script with a menu-driven interface.
 
-Script Features
+## Script Features
 * Menu Options:
   * Show Configuration: Displays current settings as a pscustomobject
   * Change Configuration: Prompts user for new values and updates the file
   * Exit: Closes the menu
 
-Input Validation
+## Input Validation
 * Days must be digits only
 * Time must follow H:MM AM/PM format
 * Menu accepts only options 1, 2, or 3
 
-Functions
+## Functions
 * readConfiguration
 * changeConfiguration
 * configurationMenu
@@ -33,11 +33,11 @@ Functions
 
 # B. PowerShell Email
 
-Setup
+## Setup
 * Generate an app password via Google App Passwords
 * Save the password securely
 
-Script
+## Script
 * Email.ps1: Contains the function SendAlertEmail($Body)
 * Uses personal Champlain email for $From and $To
 * Uses app password for $Password
@@ -49,17 +49,17 @@ Script
 
 # C. Scheduler
 
-Script
+## Script
 * Scheduler.ps1: Contains logic to schedule the email script based on configuration.txt
 
 ***
 
 # D. Putting It All Together
 
-Script
+## Script
 * main.ps1: Combines all components using dot sourcing:
 
-Behavior
+## Behavior
 * Sends one email immediately upon execution
 * Sends another at the scheduled time
 
