@@ -35,3 +35,13 @@ Welcome to the SavC-TechJournal-SYS320 wiki! This chronicles my labs and notes f
 [[HTML Elements and Web Requests]]
 
 [[Scraping Champlain Classes]]
+
+# Week 6: Menus and Input Validation
+
+[[Local User Management Menu]]
+
+[[Turn to Menu]]
+
+# Week 7: Scheduled Email Reports
+
+[[Task Scheduler Lab]]
